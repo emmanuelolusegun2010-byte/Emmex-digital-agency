@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Emmex Digital Agency — Ecommerce Expert</title>
+  <meta name="description" content="Emmex Digital Agency — Ecommerce experts for Shopify, Wix and WordPress-powered stores." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Emmex Digital Agency</h1>
+        <p class="tagline">Special: Ecommerce expert</p>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#expertise">Ecommerce Expert</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Build, Launch & Grow Your Online Store</h2>
+        <p class="lead">We design beautiful, high-converting ecommerce stores with the best platform for your business — Shopify, Wix or WordPress (WooCommerce).</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#contact">Request a Free Audit</a>
+          <a class="btn outline" href="#expertise">Why We Help</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h3>Our Services</h3>
+      <div class="service-cards">
+        <article class="card">
+          <h4>Store Setup & Design</h4>
+          <p>Custom storefronts, mobile-first design, product layouts and brand-aligned UX to increase conversions.</p>
+        </article>
+
+        <article class="card">
+          <h4>Platform Migration</h4>
+          <p>Smooth migration from legacy platforms or marketplaces to Shopify, Wix or WordPress with minimal downtime.</p>
+        </article>
+
+        <article class="card">
+          <h4>Optimization & Growth</h4>
+          <p>SEO, speed optimizations, analytics setup and paid ad landing-page improvements for scalable revenue growth.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="expertise" class="container expertise">
+      <h3>Ecommerce Expertise — Which platform is right for you?</h3>
+      <p class="intro">We specialise in multiple ecommerce platforms so we can recommend and build the best solution for your needs. Below is a concise comparison of Wix, Shopify, and WordPress (WooCommerce).</p>
+
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4>Wix</h4>
+          <ul>
+            <li><strong>Best for:</strong> Small stores, quick setups, low technical overhead.</li>
+            <li><strong>Pros:</strong> Drag-and-drop editor, all-in-one hosting, affordable starter plans.</li>
+            <li><strong>Cons:</strong> Less flexibility for large catalogs / advanced integrations.</li>
+            <li><strong>When to choose:</strong> If you want a fast, budget-friendly storefront without custom development.</li>
+          </ul>
+        </div>
+
+        <div class="compare-card">
+          <h4>Shopify</h4>
+          <ul>
+            <li><strong>Best for:</strong> Scalable ecommerce, growing stores, multi-channel selling.</li>
+            <li><strong>Pros:</strong> Robust app ecosystem, secure payments, excellent performance and commerce features.</li>
+            <li><strong>Cons:</strong> Transaction fees (depending on gateway), monthly platform cost; customizations often require Shopify Liquid knowledge.</li>
+            <li><strong>When to choose:</strong> If you plan to grow quickly, need reliable commerce features, or multi-channel selling (marketplaces, socials).</li>
+          </ul>
+        </div>
+
+        <div class="compare-card">
+          <h4>WordPress + WooCommerce</h4>
+          <ul>
+            <li><strong>Best for:</strong> Full control and flexibility, content-rich stores, complex customizations.</li>
+            <li><strong>Pros:</strong> Highly extensible, vast plugin ecosystem, complete control over hosting and code.</li>
+            <li><strong>Cons:</strong> Requires maintenance (updates, backups, security) and sometimes deeper technical knowledge.</li>
+            <li><strong>When to choose:</strong> If you need custom workflows, special integrations, or content-driven e-commerce with unique requirements.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="how-we-help">
+        <h4>How Emmex helps</h4>
+        <p>We evaluate your goals — product range, traffic expectations, marketing channels, and technical needs — then recommend the platform and implementation plan. We handle design, development, migration, integrations (payments, shipping, ERP), and SEO so you can focus on selling.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact Emmex</h3>
+      <p>Prefer email? Write to us directly at <a href="mailto:emmexdigitalagency@gmail.com">emmexdigitalagency@gmail.com</a>.</p>
+
+      <form id="contactForm" class="contact-form" onsubmit="return sendMail(event);">
+        <label>
+          Name
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          Project summary
+          <textarea id="message" name="message" placeholder="Tell us about your project, platform preference, and timeline" rows="5" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="button" class="btn outline" onclick="window.location.href='mailto:emmexdigitalagency@gmail.com'">Email Directly</button>
+        </div>
+
+        <p class="note">By clicking "Send Message" your email client will open with a draft pre-filled to emmexdigitalagency@gmail.com.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emmex Digital Agency</strong>
+        <p>Special: Ecommerce expert — <a href="mailto:emmexdigitalagency@gmail.com">emmexdigitalagency@gmail.com</a></p>
+      </div>
+      <small>&copy; <span id="year"></span> Emmex Digital Agency. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Fill current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form handler: opens user's email client with prefilled subject and body
+    function sendMail(event) {
+      event.preventDefault();
+      var name = encodeURIComponent(document.getElementById('name').value.trim());
+      var email = encodeURIComponent(document.getElementById('email').value.trim());
+      var message = encodeURIComponent(document.getElementById('message').value.trim());
+      var subject = encodeURIComponent('Website Inquiry — Emmex Digital Agency');
+      var body = encodeURIComponent(
+        'Name: ' + decodeURIComponent(name) + '\n' +
+        'Email: ' + decodeURIComponent(email) + '\n\n' +
+        'Message:\n' + decodeURIComponent(message)
+      );
+
+      // Construct mailto link. Use fallback if body is too long for some clients.
+      var mailto = 'mailto:emmexdigitalagency@gmail.com' +
+                   '?subject=' + subject +
+                   '&body=' + body;
+
+      // Open default mail client
+      window.location.href = mailto;
+      return false;
+    }
+  </script>
+
+<style>
+/* Basic reset and layout */
+:root{
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --accent:#0a66c2;
+  --muted:#6b7280;
+  --radius:10px;
+  --container:1100px;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0b1220;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  line-height:1.45;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-size:16px;
+}
+
+/* Container */
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:28px;
+}
+
+/* Header */
+.site-header{
+  background:linear-gradient(90deg, rgba(10,102,194,0.06), rgba(255,255,255,0));
+  border-bottom:1px solid rgba(15,23,42,0.04);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand h1{margin:0;font-size:1.25rem}
+.brand .tagline{margin:0;color:var(--muted);font-size:0.95rem}
+
+/* Navigation */
+.nav a{
+  margin-left:18px;
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:600;
+}
+.nav a:hover{opacity:0.85}
+
+/* Hero */
+.hero{
+  padding:48px 0;
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), transparent);
+}
+.hero .lead{color:var(--muted);max-width:70ch}
+.hero h2{margin:0 0 12px 0;font-size:2rem}
+
+/* Buttons */
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  padding:10px 16px;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  border:1px solid transparent;
+}
+.btn.primary{
+  background:var(--accent);
+  color:white;
+}
+.btn.outline{
+  background:transparent;
+  color:var(--accent);
+  border-color:rgba(10,102,194,0.12);
+}
+
+/* Services */
+.services{padding:24px 0}
+.service-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+  margin-top:12px;
+}
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(12,20,40,0.06);
+}
+
+/* Expertise compare */
+.expertise{padding:24px 0}
+.compare-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px;
+  margin-top:12px;
+}
+.compare-card{
+  background:var(--card);
+  padding:16px;
+  border-radius:12px;
+  border:1px solid rgba(11,17,26,0.04);
+}
+.compare-card ul{padding-left:18px;margin:8px 0}
+
+/* Contact form */
+.contact .contact-form{
+  margin-top:16px;
+  max-width:760px;
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 8px 30px rgba(12,20,40,0.06);
+}
+.contact-form label{
+  display:block;
+  margin-bottom:12px;
+  font-size:0.95rem;
+  color:var(--muted);
+}
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea{
+  width:100%;
+  padding:10px 12px;
+  margin-top:6px;
+  border-radius:8px;
+  border:1px solid rgba(11,17,26,0.08);
+  font-size:1rem;
+}
+.form-actions{
+  display:flex;
+  gap:10px;
+  margin-top:8px;
+  align-items:center;
+}
+.note{font-size:0.85rem;color:var(--muted);margin-top:10px}
+
+/* Footer */
+.site-footer{
+  margin-top:36px;
+  padding:18px 0;
+  background:transparent;
+  border-top:1px solid rgba(11,17,26,0.04);
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+/* Responsive */
+@media (max-width:720px){
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .nav{display:flex;gap:12px;margin-top:8px}
+  .hero h2{font-size:1.5rem}
+}
+</style>
+</body>
+</html>
